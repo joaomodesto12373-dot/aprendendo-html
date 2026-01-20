@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>Quiz para programadores</title> 
+        <meta name="description" content="Um quiz para programadores">
+    </head>
+
+    <body>
+        <header>
+            <h1>Quiz para programadores</h1>
+             <p>Testando seus conhecimentos...</p>
+        </header>
+
+        <main>
+            <!--comentarios -->
+            <section><!--cabeçario-->
+                <h2>Sobre o funcionamento</h2>
+                <p><strong>Aqui</strong> vem a explicação de como tudo funciona o quiz em <abbr title="programa">HTML</abbr> </p>
+            </section>
+
+            <section> <!--pergunta 1-->
+                <h2>Pergunta 1: Qual linguagem é usada para estruturar uma página web?</h2>
+                <form>
+                    <input type="radio" value="Python" id="p1a" name="Pergunta1">
+                    <label for="p1a">Python</label> <br>
+
+                    <input type="radio" value="HTML" id="p1b" name="Pergunta1">
+                    <label for="p1b">HTML</label><br>
+
+                    <input type="radio" value="CSS" id="p1c" name="Pergunta1">
+                    <label for="p1c">HTML</label><br>
+
+                    <input type="radio" value="Cpp" id="p1d" name="Pergunta1">
+                    <label for="p1d">C++</label><br>
+                </form>
+            </section>
+
+            <section> <!--Pergunta 2-->
+                <h2>Pergunta 2: Na URL wwww.google.com o trecho google.com é o ____</h2>
+                <form>
+                <input type="text" id="p2" name="Pergunta2" placeholder="Digite sua resposta aqui">
+
+                </form>
+            </section>
+
+            <section><!--pergunta 3-->
+                <h2>Escreva um exemplo de senha forte:</h2>
+                <form>
+                    <input type="password" id="p3" name="pergunta3" placeholder="Digite uma senha aqui">
+                </form>
+            </section>
+
+            <section><!--Pergunta 4-->
+                <h2>Pergunta 4: Em que ano lançou a primeira versão de html?</h2>
+                <form>
+                    <input type="date" id="p4" name="pergunta4">
+                </form>
+            </section>
+
+            <section><!--Pergunta 5-->
+                <h2>Pergunta 5: Quais dessas são linguagens de programação?</h2>
+                <form>
+                    <input type="checkbox" value="Python" id="p5a" name="Pergunta5">
+                    <label for="p5a">Python</label> <br>
+
+                    <input type="checkbox" value="HTML" id="p5b" name="Pergunta5">
+                    <label for="p5b">HTML</label><br>
+
+                    <input type="checkbox" value="CSS" id="p5c" name="Pergunta5">
+                    <label for="p5c">HTML</label><br>
+
+                    <input type="checkbox" value="Cpp" id="p5d" name="Pergunta5">
+                    <label for="p5d">C++</label><br>
+                </form>
+            </section>
+
+            <section><!--Pergunta 6-->
+                <h2>Pergunta 6: Faça o upload de um arquivo:</h2>
+                <form>
+                    <input type="file" id="p6" name="pergunta6">
+                </form>
+            </section>
+
+            <section><!--Pergunta 7-->
+                <h2>Pergunta 7: Selecione uma opção</h2>
+                <form>
+                    <select name="pergunta7" id="p7">
+                        <option value=""></option>
+                        <option value="Python">Python</option>
+                        <option value="Java">Java</option>
+                        <option value="HTML">HTML</option>
+
+
+                    </select>
+                </form>
+            </section>
+
+            <section><!--Pergunta 8-->
+                <h2>Pergunta 8: Escolha uma imagem</h2>
+                <figure>
+                    <img src="gato.jpg" alt="">
+                    <figcaption>Gato preto</figcaption>
+                </figure> 
+                <figure>
+                    <img src="" alt="">
+                    <figcaption>Cachorro gordo</figcaption>
+                </figure>
+            </section>
+
+            <section><!--Tabela-->
+                <table border="1">
+                    <tr>
+                        <td>0-2</td>
+                        <td>Boa tentativa</td>
+                    </tr>
+                    <tr>
+                        <td>2-4</td>
+                        <td>Tá aprendendo</td>
+                    </tr>
+                    <tr>
+                        <td>>4</td>
+                        <td>Você é bom</td>
+                    </tr>
+                </table>
+            </section>
+
+            <section>
+                <h2>Lista de respostas</h2>
+                 <details>
+                    <summary>Clique aqui para ver as respostas</summary>
+                    <ul>
+                        <li>adadad</li>
+                        <li>adadadad</li>
+                    </ul>
+                    <ol>
+                        <li>adadad</li>
+                        <li>adadadad</li>
+                    </ol>
+                </details>
+            </section><br>
+
+            <section>
+                <fieldset> <legend>Informações pessoais</legend>
+                    <h2>Nos de o seu feedback</h2>
+                    <form>
+                        <label for="name">Nome</label> <br>
+                        <input type="text" id="name" name="name"><br><br>
+                        <label for="email">Email</label> <br>
+                        <input type="email" id="email" name="email"><br><br>
+                        <label for="DN">Data de nascimento</label> <br>
+                        <input type="date" id="DN" name="DN"><br><br>
+                        <label for="comentarios">Comentarios</label><br>
+                        <textarea name="comentarios" id="comentarios" rows="5" cols="50" placeholder="Digite seus comentarios aqui"></textarea>
+                    </form>
+                </fieldset>
+            </section>
+
+
+
+
+
+        </main>
+
+        <footer>
+            <fieldset> <legend>Sobre nós</legend>
+             <p>&copy; Todos os direitos reservados por Modesto, ele mesmo. </p><br>
+             <p>Para saber mais <a href="https://www.youtube.com/watch?v=Fhy-5CtVkiM" target="_blank">click aqui</a>.</p>
+             <p>Para minha outra página <a href="index2.html">click aqui</a>.</p>
+            </fieldset>
+            </footer>
+            
+        
+    </body>
+</html>
